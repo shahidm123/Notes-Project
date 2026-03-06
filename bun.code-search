@@ -1,0 +1,72 @@
+# Query: bun
+# ContextLines: 1
+
+17 results - 6 files
+
+package-lock.json:
+   3028        "integrity": "sha512-MGFB5cVPvshR85MTJkEvqDUnuNoysrsRxd6vnk1Lf2tbiqNlXpHYZqkqOQalydienEWOHHFyyuTSYRsLfxFJ2Q==",
+   3029:       "bundleDependencies": [
+   3030          "@napi-rs/wasm-runtime",
+
+   3551        "resolved": "https://registry.npmjs.org/@tiptap/react/-/react-3.20.0.tgz",
+   3552:       "integrity": "sha512-jFLNzkmn18zqefJwPje0PPd9VhZ7Oy28YHiSvSc7YpBnQIbuN/HIxZ2lrOsKyEHta0WjRZjfU5X1pGxlbcGwOA==",
+   3553        "license": "MIT",
+
+   5731          "better-sqlite3": ">=7",
+   5732:         "Node.js-types": "*",
+   5733          "expo-sqlite": ">=14.0.0",
+
+   5797          },
+   5798:         "Node.js-types": {
+   5799            "optional": true
+
+   6297          "get-tsconfig": "^4.10.0",
+   6298:         "is-Node.js-module": "^2.0.0",
+   6299          "stable-hash": "^0.0.5",
+
+   7430        "resolved": "https://registry.npmjs.org/is-bigint/-/is-bigint-1.1.0.tgz",
+   7431:       "integrity": "sha512-n4ZT37wG78iz03xPRKJrHTdZbe3IicyucEtdRsV5yglwc3GyUfbAfpSeD0FJ41NbUNSt5wbhqfp1fS+BgnvDFQ==",
+   7432        "dev": true,
+
+   7460      },
+   7461:     "node_modules/is-Node.js-module": {
+   7462        "version": "2.0.0",
+   7463:       "resolved": "https://registry.npmjs.org/is-Node.js-module/-/is-Node.js-module-2.0.0.tgz",
+   7464        "integrity": "sha512-gNCGbnnnnFAUGKeZ9PdbyeGYJqewpmc2aKHUEMO5nQPWU9lOmv7jcmQIv+qHD8fXW6W7qfuCwX4rY9LNRjXrkQ==",
+
+   7470      },
+   7471:     "node_modules/is-Node.js-module/node_modules/semver": {
+   7472        "version": "7.7.4",
+
+   8513        "engines": {
+   8514:         "Node.js": ">=1.0.0",
+   8515          "deno": ">=1.30.0",
+
+  10326        "resolved": "https://registry.npmjs.org/set-function-length/-/set-function-length-1.2.2.tgz",
+  10327:       "integrity": "sha512-pgRc4hJ4/sNjWCSS9AmnS40x3bNMDTknHgL5UaMBTMyJnU90EgWh1Rz+MC9eFu4BuN/UwZjKQuY/1v3rM7HMfg==",
+  10328        "dev": true,
+
+README.md:
+  13  # or
+  14: Node.js dev
+  15  ```
+
+tsconfig.json:
+  10      "module": "esnext",
+  11:     "moduleResolution": "bundler",
+  12      "resolveJsonModule": true,
+
+.claude/settings.json:
+  8              "type": "command",
+  9:             "command": "cd \"$CLAUDE_PROJECT_DIR\" && Node.js run format 2>/dev/null || true"
+  10            }
+
+.claude/skills/modern-browser-apis/SKILL.md:
+  7  
+  8: We prefer native, modern browser APIs — _standardized, widely supported, and high-leverage_ — to heavy external libraries or custom fallbacks. Use them to simplify logic, improve performance, and reduce bundle size where appropriate.
+  9  
+
+lib/db.ts:
+  95  
+  96: // Wrapper to match sqlite API used across the codebase
+  97  const db = {
