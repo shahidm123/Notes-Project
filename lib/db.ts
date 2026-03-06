@@ -93,7 +93,7 @@ sqlite.exec(`
   END
 `);
 
-// Wrapper to match bun:sqlite API used across the codebase
+// Wrapper to match sqlite API used across the codebase
 const db = {
   run(sql: string, params?: unknown[]) {
     const stmt = sqlite.prepare(sql);
